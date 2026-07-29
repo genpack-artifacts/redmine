@@ -10,7 +10,6 @@
         "dev-ruby/rmagick",
         "dev-ruby/public_suffix",
         "dev-ruby/htmlentities",
-        //"dev-ruby/ruby-openid", // removed from portage, it seems
         "dev-ruby/yard",
         "www-servers/puma",
         "dev-ruby/addressable",
@@ -19,7 +18,6 @@
         "#dev-ruby/bundler"
     ],
     accept_keywords: {
-        "<mail-mta/postfix-3.12": null, // it looks running kernel and doesn't know Linux 7
     },
     use: {
         "sys-apps/genpack-init": "exec-guard",
