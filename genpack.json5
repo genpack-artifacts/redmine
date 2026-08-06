@@ -15,7 +15,7 @@
         "dev-ruby/addressable",
         "dev-libs/openssl-compat", // needed by passenger
         "www-apache/passenger",
-        "#dev-ruby/bundler"
+        "app-text/pandoc-bin", 
     ],
     accept_keywords: {
     },
